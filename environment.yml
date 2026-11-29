@@ -1,0 +1,13 @@
+name: yolo-sky
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - onnxruntime-directml==1.24.4
+      - openvino==2026.4.1
+      - opencv-python==5.1.0.95
+      - wgc-python==2.1.2
+      - pywin32==312
+      - numpy==2.4.6
